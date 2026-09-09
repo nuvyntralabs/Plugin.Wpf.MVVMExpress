@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.17763.0</TargetFramework>
+    <RootNamespace>Plugin.Wpf.MVVMExpress.Navigation.Tests</RootNamespace>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plugin.Wpf.MVVMExpress\Plugin.Wpf.MVVMExpress.csproj" />
+    <ProjectReference Include="..\..\src\Plugin.Wpf.MVVMExpress.Navigation\Plugin.Wpf.MVVMExpress.Navigation.csproj" />
+    <ProjectReference Include="..\..\src\Plugin.Wpf.MVVMExpress.Testing\Plugin.Wpf.MVVMExpress.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

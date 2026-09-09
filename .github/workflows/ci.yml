@@ -107,6 +107,8 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "10.0.x"
+      - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Navigation.Tests/Plugin.Wpf.MVVMExpress.Navigation.Tests.csproj -c Release --nologo
+      - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Dialogs.Tests/Plugin.Wpf.MVVMExpress.Dialogs.Tests.csproj -c Release --nologo
       - run: |
           dotnet pack src/Plugin.Wpf.MVVMExpress/Plugin.Wpf.MVVMExpress.csproj -c Release -o artifacts
           dotnet pack src/Plugin.Wpf.MVVMExpress.Navigation/Plugin.Wpf.MVVMExpress.Navigation.csproj -c Release -o artifacts

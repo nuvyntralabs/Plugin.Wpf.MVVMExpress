@@ -3,6 +3,7 @@
 ## 1.0.0
 
 - First stable release. Same Core contract as 0.1.2-preview: Frame navigation, dialogs, validation, pagination, templates, and IDE extensions.
+- Host navigator / toast tests and known-limitations doc.
 
 ## 0.1.2-preview
 

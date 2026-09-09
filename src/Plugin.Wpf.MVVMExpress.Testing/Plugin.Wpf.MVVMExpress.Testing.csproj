@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsAotCompatible>true</IsAotCompatible>
+    <RootNamespace>Plugin.Wpf.MVVMExpress.Testing</RootNamespace>
+    <AssemblyName>Plugin.Wpf.MVVMExpress.Testing</AssemblyName>
+    <PackageId>Plugin.Wpf.MVVMExpress.Testing</PackageId>
+    <Title>WPF MVVMExpress — test fakes</Title>
+    <Description>LeakProbe, ScaleProfile, FakeDialogs, FakeNavigator, FakeMainThread, FakeConnectivity, FakeMessageHub, and ScopedNavigator for unit-testing Plugin.Wpf.MVVMExpress ViewModels.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plugin.Wpf.MVVMExpress.Core\Plugin.Wpf.MVVMExpress.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

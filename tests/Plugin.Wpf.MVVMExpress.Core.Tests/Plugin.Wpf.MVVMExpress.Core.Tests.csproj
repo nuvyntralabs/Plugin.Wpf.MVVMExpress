@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Plugin.Wpf.MVVMExpress.Core.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plugin.Wpf.MVVMExpress.Core\Plugin.Wpf.MVVMExpress.Core.csproj" />
+    <ProjectReference Include="..\..\src\Plugin.Wpf.MVVMExpress.Testing\Plugin.Wpf.MVVMExpress.Testing.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <RootNamespace>Plugin.Wpf.MVVMExpress</RootNamespace>
+    <AssemblyName>Plugin.Wpf.MVVMExpress</AssemblyName>
+    <PackageId>Plugin.Wpf.MVVMExpress</PackageId>
+    <Title>WPF MVVMExpress host — DI, dispatcher, lifecycle</Title>
+    <Description>WPF host for MVVMExpress: UseWpfMvvmExpress, DispatcherMainThread, window context, and Loaded/Unloaded ViewModel lifecycle. Depends on Plugin.Wpf.MVVMExpress.Core.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plugin.Wpf.MVVMExpress.Core\Plugin.Wpf.MVVMExpress.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

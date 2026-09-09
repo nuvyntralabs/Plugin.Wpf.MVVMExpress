@@ -1,0 +1,145 @@
+# WPF family: Core/Validation/Pagination/Testing pack on linux.
+# Host / Navigation / Dialogs require UseWPF and pack on windows.
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  version-align:
+    name: Version alignment
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: nuvyntralabs/MauiEssentials
+          ref: main
+          path: .ci-tools
+      - name: Require matching packable package versions
+        run: |
+          set -euo pipefail
+          script=".ci-tools/.github/scripts/check-versions.py"
+          python3 "$script" --plugin-root .
+
+  version-check:
+    name: NuGet release
+    needs: [version-align]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: nuvyntralabs/MauiEssentials
+          ref: main
+          path: .ci-tools
+      - name: Check NUGET_KEY and published version
+        env:
+          NUGET_KEY: ${{ secrets.NUGET_KEY }}
+        run: python3 .ci-tools/.github/scripts/check-nuget-release.py --plugin-root .
+
+  test:
+    name: Unit tests
+    needs: [version-check]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Core.Tests/Plugin.Wpf.MVVMExpress.Core.Tests.csproj -c Release --nologo
+      - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Validation.Tests/Plugin.Wpf.MVVMExpress.Validation.Tests.csproj -c Release --nologo
+      - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Pagination.Tests/Plugin.Wpf.MVVMExpress.Pagination.Tests.csproj -c Release --nologo
+
+  linux:
+    name: Pack linux
+    needs: [test]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - run: |
+          dotnet pack src/Plugin.Wpf.MVVMExpress.Core/Plugin.Wpf.MVVMExpress.Core.csproj -c Release -o artifacts
+          dotnet pack src/Plugin.Wpf.MVVMExpress.Validation/Plugin.Wpf.MVVMExpress.Validation.csproj -c Release -o artifacts
+          dotnet pack src/Plugin.Wpf.MVVMExpress.Pagination/Plugin.Wpf.MVVMExpress.Pagination.csproj -c Release -o artifacts
+          dotnet pack src/Plugin.Wpf.MVVMExpress.Testing/Plugin.Wpf.MVVMExpress.Testing.csproj -c Release -o artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nuget-linux
+          path: artifacts/*.nupkg
+
+  windows:
+    name: Pack windows
+    needs: [test]
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - run: |
+          dotnet pack src/Plugin.Wpf.MVVMExpress/Plugin.Wpf.MVVMExpress.csproj -c Release -o artifacts
+          dotnet pack src/Plugin.Wpf.MVVMExpress.Navigation/Plugin.Wpf.MVVMExpress.Navigation.csproj -c Release -o artifacts
+          dotnet pack src/Plugin.Wpf.MVVMExpress.Dialogs/Plugin.Wpf.MVVMExpress.Dialogs.csproj -c Release -o artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nuget-windows
+          path: artifacts/*.nupkg
+
+  publish:
+    name: nuget.org and GitHub Packages
+    needs: [linux, windows]
+    if: success()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: nuvyntralabs/MauiEssentials
+          ref: main
+          path: .ci-tools
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - uses: actions/download-artifact@v4
+        with:
+          name: nuget-linux
+          path: packages
+      - uses: actions/download-artifact@v4
+        with:
+          name: nuget-windows
+          path: packages
+      - name: Push nupkg
+        env:
+          NUGET_KEY: ${{ secrets.NUGET_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 .ci-tools/.github/scripts/push-nuget-packages.py --packages-dir packages

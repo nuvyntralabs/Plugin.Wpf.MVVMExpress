@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <RootNamespace>Plugin.Wpf.MVVMExpress.Dialogs</RootNamespace>
+    <AssemblyName>Plugin.Wpf.MVVMExpress.Dialogs</AssemblyName>
+    <PackageId>Plugin.Wpf.MVVMExpress.Dialogs</PackageId>
+    <Title>WPF MVVMExpress — dialogs and toasts</Title>
+    <Description>WpfDialogs adapts IDialogs to MessageBox. WpfNotifier shows an AdornerLayer toast. ViewModels depend on IDialogs / INotifier, not Window.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plugin.Wpf.MVVMExpress\Plugin.Wpf.MVVMExpress.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsAotCompatible>true</IsAotCompatible>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+    <RootNamespace>Plugin.Wpf.MVVMExpress.Pagination</RootNamespace>
+    <AssemblyName>Plugin.Wpf.MVVMExpress.Pagination</AssemblyName>
+    <PackageId>Plugin.Wpf.MVVMExpress.Pagination</PackageId>
+    <Title>WPF MVVMExpress — pagination and search</Title>
+    <Description>PagedCollection, SnapshotCollection, and SearchQuery for Plugin.Wpf.MVVMExpress lists.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Plugin.Wpf.MVVMExpress.Core\Plugin.Wpf.MVVMExpress.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <TrimmerRootDescriptor Include="ILLink.Descriptors.xml" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Plugin.Wpf.MVVMExpress.Pagination.Tests" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,19 @@
+<Window x:Class="Plugin.Wpf.MVVMExpress.Playground.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MVVMExpress Playground"
+        Width="720"
+        Height="520">
+  <AdornerDecorator>
+    <DockPanel>
+      <TextBlock DockPanel.Dock="Top"
+                 Margin="16,12,16,0"
+                 FontSize="18"
+                 FontWeight="SemiBold"
+                 Text="Plugin.Wpf.MVVMExpress" />
+      <Frame x:Name="NavigationHost"
+             NavigationUIVisibility="Hidden"
+             JournalOwnership="OwnsJournal" />
+    </DockPanel>
+  </AdornerDecorator>
+</Window>

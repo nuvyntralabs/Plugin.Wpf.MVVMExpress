@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Plugin.Wpf.MVVMExpress.Validation.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Plugin.Wpf.MVVMExpress.Validation\Plugin.Wpf.MVVMExpress.Validation.csproj" />
+    <ProjectReference Include="..\..\src\Plugin.Wpf.MVVMExpress.Testing\Plugin.Wpf.MVVMExpress.Testing.csproj" />
+    <Content Include="..\..\src\Plugin.Wpf.MVVMExpress.Validation\ILLink.Descriptors.xml" Link="ILLink.Descriptors.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

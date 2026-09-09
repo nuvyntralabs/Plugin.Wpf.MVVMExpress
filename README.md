@@ -4,7 +4,7 @@ Modular MVVM for **WPF** on .NET 10: ViewModels, async commands, Frame navigatio
 
 **Product:** MVVMExpress (WPF family)
 **Package prefix:** `Plugin.Wpf.MVVMExpress`
-**Status:** `0.1.2-preview`
+**Status:** `1.0.0` (stable)
 **This is not** Plugin.Maui.MVVMExpress and does not reference those packages.
 
 [![NuGet](https://img.shields.io/nuget/v/Plugin.Wpf.MVVMExpress.Core.svg?label=NuGet)](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core)

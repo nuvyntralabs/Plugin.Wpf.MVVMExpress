@@ -1,4 +1,4 @@
-# API parity — Maui 1.3 vs WPF 0.1
+# API parity — Maui 1.3 vs WPF 1.0
 
 | Surface | Status |
 | --- | --- |

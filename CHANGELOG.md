@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0
+
+- First stable release. Same Core contract as 0.1.2-preview: Frame navigation, dialogs, validation, pagination, templates, and IDE extensions.
+
 ## 0.1.2-preview
 
 - `Plugin.Wpf.MVVMExpress.Templates`: `dotnet new wpf-mvvmexpress` (app) and `wpf-mvvmexpress-page` (item).

@@ -2,7 +2,7 @@
   "name": "wpf-mvvmexpress",
   "displayName": "WPF MVVMExpress",
   "description": "Create WPF MVVMExpress apps and pages via dotnet new. Templates stay in Plugin.Wpf.MVVMExpress.Templates.",
-  "version": "0.1.2-preview",
+  "version": "1.0.0",
   "publisher": "nuvyntralabs",
   "license": "MIT",
   "repository": {

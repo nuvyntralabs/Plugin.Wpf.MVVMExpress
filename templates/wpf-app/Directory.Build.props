@@ -4,6 +4,6 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
-    <WpfMvvmExpressVersion>0.1.2-preview</WpfMvvmExpressVersion>
+    <WpfMvvmExpressVersion>1.0.0</WpfMvvmExpressVersion>
   </PropertyGroup>
 </Project>

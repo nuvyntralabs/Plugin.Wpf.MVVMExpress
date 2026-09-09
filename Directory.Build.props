@@ -19,8 +19,8 @@
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
-    <Version>0.1.2-preview</Version>
-    <PackageReleaseNotes>0.1.2-preview: dotnet new wpf-mvvmexpress templates and VS Code / Visual Studio extensions. 0.1.1-preview: debounce coalescing.</PackageReleaseNotes>
+    <Version>1.0.0</Version>
+    <PackageReleaseNotes>1.0.0: first stable WPF MVVMExpress. Frame navigation, dialogs, templates, and VS Code / Visual Studio extensions.</PackageReleaseNotes>
     <PackageTags>wpf;dotnet;mvvm;mvvm-express;commands;async-state;navigation;dialogs;mauiessentials;nuget</PackageTags>
   </PropertyGroup>
 </Project>

@@ -7,7 +7,7 @@ Modular MVVM application framework for WPF.
 - Product: MVVMExpress (WPF family)
 - Package prefix: `Plugin.Wpf.MVVMExpress`
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Status: **0.1.2-preview**
+- Status: **1.0.0** (stable)
 - TFMs: Core/Validation/Pagination/Testing `net10.0`; Host/Navigation/Dialogs `net10.0-windows10.0.17763.0` + `UseWPF`
 
 ## When to consider this repository

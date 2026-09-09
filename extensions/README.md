@@ -11,7 +11,7 @@ This is not the MAUI MVVMExpress extension.
 
 After the template pack is installed, Visual Studio’s **File → New → Project** lists **MVVMExpress WPF App** (`ide.host.json` on the project template). **Add → New Item** lists **MVVMExpress WPF Page**.
 
-Requires the .NET SDK on PATH. Extension version is `0.1.2-preview`, same as Plugin.Wpf.MVVMExpress.
+Requires the .NET SDK on PATH. Extension version is `1.0.0`, same as Plugin.Wpf.MVVMExpress.
 
 ## Install from Marketplace
 
@@ -26,12 +26,12 @@ In the editor: **Extensions** → search **WPF MVVMExpress** → **Install**. Th
 
 ## Install (sideload)
 
-Packed installers (version `0.1.2-preview`) are in [`dist/`](dist/):
+Packed installers (version `1.0.0`) are in [`dist/`](dist/):
 
 | Host | File | Install |
 | --- | --- | --- |
-| Visual Studio Code | `dist/nuvyntralabs.wpf-mvvmexpress-0.1.2-preview.vsix` | `code --install-extension extensions/dist/nuvyntralabs.wpf-mvvmexpress-0.1.2-preview.vsix` |
-| Visual Studio 2022+ | `dist/nuvyntralabs.WpfMVVMExpress.VisualStudio.0.1.2-preview.vsix` | Double-click the `.vsix`, or **Extensions → Manage Extensions → Install from VSIX…** |
+| Visual Studio Code | `dist/nuvyntralabs.wpf-mvvmexpress-1.0.0.vsix` | `code --install-extension extensions/dist/nuvyntralabs.wpf-mvvmexpress-1.0.0.vsix` |
+| Visual Studio 2022+ | `dist/nuvyntralabs.WpfMVVMExpress.VisualStudio.1.0.0.vsix` | Double-click the `.vsix`, or **Extensions → Manage Extensions → Install from VSIX…** |
 
 After Visual Studio install, the package loads in the background and installs `Plugin.Wpf.MVVMExpress.Templates`, so **File → New → Project** lists **MVVMExpress WPF App**. **Tools → WPF MVVMExpress** is present after install.
 

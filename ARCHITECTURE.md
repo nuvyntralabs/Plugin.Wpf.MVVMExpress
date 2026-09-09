@@ -1,6 +1,6 @@
 # Plugin.Wpf.MVVMExpress Architecture
 
-Independent WPF MVVM family. **0.1.2-preview.** Aligned with the Plugin.Maui.MVVMExpress 1.3 Core contract, but **not** a package reference to that family.
+Independent WPF MVVM family. **1.0.0.** Aligned with the Plugin.Maui.MVVMExpress 1.3 Core contract, but **not** a package reference to that family.
 
 ## Principles
 

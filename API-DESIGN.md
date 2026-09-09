@@ -1,6 +1,6 @@
 # Plugin.Wpf.MVVMExpress Public API Design
 
-**0.1.0-preview** contract. Namespaces start with `Plugin.Wpf.MVVMExpress`. Core shapes match Maui 1.3 so a ViewModel ports with a namespace swap. This is **not** a type-forward of `Plugin.Maui.MVVMExpress.*`.
+**1.0.0** contract. Namespaces start with `Plugin.Wpf.MVVMExpress`. Core shapes match Maui 1.3 so a ViewModel ports with a namespace swap. This is **not** a type-forward of `Plugin.Maui.MVVMExpress.*`.
 
 ## Hosting
 
@@ -26,6 +26,6 @@ options.UseAuth<TChallenge>();
 - `WpfDialogs` / `WpfNotifier` / `WpfToastPresenter`
 - `WpfFormViewModel` (`INotifyDataErrorInfo`)
 
-## Skipped in 0.1
+## Out of 1.0
 
-Shell, `UseDeepLinks`, `UseSecureSessionAuth`, source generators, templates, Reactive, CommunityToolkit compatibility, `NavigateForResultAsync`.
+Shell, `UseDeepLinks`, `UseSecureSessionAuth`, source generators, Reactive, CommunityToolkit compatibility, `NavigateForResultAsync`. Templates and IDE extensions shipped in 0.1.2-preview / 1.0.0.

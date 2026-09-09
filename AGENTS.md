@@ -19,7 +19,7 @@ WPF apps that need an MVVM application shell (ViewModels, commands, Frame naviga
 1. Read [ARCHITECTURE.md](ARCHITECTURE.md), [API-DESIGN.md](API-DESIGN.md), [API-PARITY.md](API-PARITY.md).
 2. Do not add a PackageReference to `Plugin.Maui.MVVMExpress.*`.
 3. Do not invent a Shell host.
-4. Never publish NuGet packages from a local clone.
+4. Never publish NuGet packages from a local clone. CI pushes nuget.org with `NUGET_KEY_WPF` and GitHub Packages with `GITHUB_TOKEN`. Plugin.Maui.* keeps using `NUGET_KEY`.
 
 ## Important
 

@@ -1,5 +1,7 @@
 # WPF family: Core/Validation/Pagination/Testing pack on linux.
 # Host / Navigation / Dialogs require UseWPF and pack on windows.
+# nuget.org uses NUGET_KEY_WPF (Plugin.Wpf.*). GitHub Packages uses GITHUB_TOKEN.
+# Plugin.Maui.* repos keep using NUGET_KEY.
 name: CI
 
 on:
@@ -52,10 +54,16 @@ jobs:
           repository: nuvyntralabs/MauiEssentials
           ref: main
           path: .ci-tools
-      - name: Check NUGET_KEY and published version
+      - name: Check NUGET_KEY_WPF and published version
         env:
-          NUGET_KEY: ${{ secrets.NUGET_KEY }}
-        run: python3 .ci-tools/.github/scripts/check-nuget-release.py --plugin-root .
+          NUGET_KEY: ${{ secrets.NUGET_KEY_WPF }}
+        run: |
+          set -euo pipefail
+          if [ -z "${NUGET_KEY}" ]; then
+            echo "::error::NUGET_KEY_WPF secret is empty. Add a nuget.org API key scoped to Plugin.Wpf.* under Settings → Secrets and variables → Actions. Plugin.Maui.* keeps using NUGET_KEY."
+            exit 1
+          fi
+          python3 .ci-tools/.github/scripts/check-nuget-release.py --plugin-root .
 
   test:
     name: Unit tests
@@ -89,7 +97,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: nuget-linux
-          path: artifacts/*.nupkg
+          path: |
+            artifacts/*.nupkg
+            artifacts/*.snupkg
 
   windows:
     name: Pack windows
@@ -108,7 +118,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: nuget-windows
-          path: artifacts/*.nupkg
+          path: |
+            artifacts/*.nupkg
+            artifacts/*.snupkg
 
   publish:
     name: nuget.org and GitHub Packages
@@ -139,7 +151,13 @@ jobs:
           path: packages
       - name: Push nupkg
         env:
-          NUGET_KEY: ${{ secrets.NUGET_KEY }}
+          NUGET_KEY: ${{ secrets.NUGET_KEY_WPF }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-        run: python3 .ci-tools/.github/scripts/push-nuget-packages.py --packages-dir packages
+        run: |
+          set -euo pipefail
+          if [ -z "${NUGET_KEY}" ]; then
+            echo "::error::NUGET_KEY_WPF secret is empty. Add a nuget.org API key scoped to Plugin.Wpf.* under Settings → Secrets and variables → Actions. Plugin.Maui.* keeps using NUGET_KEY."
+            exit 1
+          fi
+          python3 .ci-tools/.github/scripts/push-nuget-packages.py --packages-dir packages

@@ -44,9 +44,9 @@ public sealed class CommandPipelineTests
             options: new AsyncCommandOptions { Debounce = TimeSpan.FromMilliseconds(200) });
 
         var first = command.ExecuteAsync();
-        await Task.Delay(20);
         var second = command.ExecuteAsync();
-        await Task.WhenAll(first, second);
+        var third = command.ExecuteAsync();
+        await Task.WhenAll(first, second, third);
         Assert.Equal(1, runs);
     }
 

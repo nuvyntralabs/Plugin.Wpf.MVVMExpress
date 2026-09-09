@@ -19,8 +19,8 @@
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
-    <Version>0.1.0-preview</Version>
-    <PackageReleaseNotes>0.1.0-preview: Independent WPF MVVMExpress family. Core, Host, Frame navigation, dialogs, validation, pagination, testing.</PackageReleaseNotes>
+    <Version>0.1.1-preview</Version>
+    <PackageReleaseNotes>0.1.1-preview: Debounce coalesces rapid ExecuteAsync calls without a timing-sensitive gap. 0.1.0-preview: Independent WPF MVVMExpress family.</PackageReleaseNotes>
     <PackageTags>wpf;dotnet;mvvm;mvvm-express;commands;async-state;navigation;dialogs;mauiessentials;nuget</PackageTags>
   </PropertyGroup>
 </Project>

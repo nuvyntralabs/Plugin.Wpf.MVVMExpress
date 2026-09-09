@@ -46,14 +46,23 @@ internal sealed class CommandPipeline
         }
 
         CancellationTokenSource debounceCts;
+        CancellationTokenSource? previous;
         int generation;
         lock (_gate)
         {
-            _debounce?.Cancel();
-            _debounce?.Dispose();
+            previous = _debounce;
             generation = ++_debounceGeneration;
             debounceCts = new CancellationTokenSource();
             _debounce = debounceCts;
+        }
+
+        try
+        {
+            previous?.Cancel();
+        }
+        catch (ObjectDisposedException)
+        {
+            // Previous waiter already finished.
         }
 
         try
@@ -62,11 +71,18 @@ internal sealed class CommandPipeline
             await Task.Delay(debounce, linked.Token).ConfigureAwait(false);
             lock (_gate)
             {
-                return generation == _debounceGeneration;
+                if (generation != _debounceGeneration)
+                {
+                    debounceCts.Dispose();
+                    return false;
+                }
+
+                return true;
             }
         }
         catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
+            debounceCts.Dispose();
             return false;
         }
     }

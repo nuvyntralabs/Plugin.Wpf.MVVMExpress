@@ -7,11 +7,13 @@
     <Project Path="src/Plugin.Wpf.MVVMExpress.Validation/Plugin.Wpf.MVVMExpress.Validation.csproj" />
     <Project Path="src/Plugin.Wpf.MVVMExpress.Pagination/Plugin.Wpf.MVVMExpress.Pagination.csproj" />
     <Project Path="src/Plugin.Wpf.MVVMExpress.Testing/Plugin.Wpf.MVVMExpress.Testing.csproj" />
+    <Project Path="src/Plugin.Wpf.MVVMExpress.Templates/Plugin.Wpf.MVVMExpress.Templates.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Plugin.Wpf.MVVMExpress.Core.Tests/Plugin.Wpf.MVVMExpress.Core.Tests.csproj" />
     <Project Path="tests/Plugin.Wpf.MVVMExpress.Validation.Tests/Plugin.Wpf.MVVMExpress.Validation.Tests.csproj" />
     <Project Path="tests/Plugin.Wpf.MVVMExpress.Pagination.Tests/Plugin.Wpf.MVVMExpress.Pagination.Tests.csproj" />
+    <Project Path="tests/Plugin.Wpf.MVVMExpress.Templates.Tests/Plugin.Wpf.MVVMExpress.Templates.Tests.csproj" />
   </Folder>
   <Folder Name="/samples/">
     <Project Path="samples/Playground/Plugin.Wpf.MVVMExpress.Playground.csproj" />

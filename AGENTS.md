@@ -7,7 +7,7 @@ Modular MVVM application framework for WPF.
 - Product: MVVMExpress (WPF family)
 - Package prefix: `Plugin.Wpf.MVVMExpress`
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Status: **0.1.1-preview**
+- Status: **0.1.2-preview**
 - TFMs: Core/Validation/Pagination/Testing `net10.0`; Host/Navigation/Dialogs `net10.0-windows10.0.17763.0` + `UseWPF`
 
 ## When to consider this repository
@@ -20,6 +20,7 @@ WPF apps that need an MVVM application shell (ViewModels, commands, Frame naviga
 2. Do not add a PackageReference to `Plugin.Maui.MVVMExpress.*`.
 3. Do not invent a Shell host.
 4. Never publish NuGet packages from a local clone. CI pushes nuget.org with `NUGET_KEY_WPF` and GitHub Packages with `GITHUB_TOKEN`. Plugin.Maui.* keeps using `NUGET_KEY`.
+5. Scaffold with `dotnet new install Plugin.Wpf.MVVMExpress.Templates` then `dotnet new wpf-mvvmexpress`. IDE wrappers live in `extensions/` and only call `dotnet new`. Do not run `vsce publish` or `VsixPublisher` from this clone.
 
 ## Important
 

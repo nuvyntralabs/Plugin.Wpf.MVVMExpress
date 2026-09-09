@@ -4,7 +4,7 @@ Modular MVVM for **WPF** on .NET 10: ViewModels, async commands, Frame navigatio
 
 **Product:** MVVMExpress (WPF family)
 **Package prefix:** `Plugin.Wpf.MVVMExpress`
-**Status:** `0.1.1-preview`
+**Status:** `0.1.2-preview`
 **This is not** Plugin.Maui.MVVMExpress and does not reference those packages.
 
 [![NuGet](https://img.shields.io/nuget/v/Plugin.Wpf.MVVMExpress.Core.svg?label=NuGet)](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core)
@@ -30,6 +30,22 @@ builder.Services.UseWpfMvvmExpress(o => o
 
 There is no Shell host. Use a `Frame` named `NavigationHost`.
 
+## Templates and IDE extensions
+
+```bash
+dotnet new install Plugin.Wpf.MVVMExpress.Templates
+dotnet new wpf-mvvmexpress -n MyApp
+dotnet new wpf-mvvmexpress-page -n Catalog --namespace MyApp
+```
+
+| Host | How |
+| --- | --- |
+| CLI | [`Plugin.Wpf.MVVMExpress.Templates`](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Templates) |
+| Visual Studio Code | Search [WPF MVVMExpress](https://marketplace.visualstudio.com/search?term=WPF%20MVVMExpress&target=VSCode&category=All%20categories&sortBy=Relevance) |
+| Visual Studio 2022+ | Search [WPF MVVMExpress](https://marketplace.visualstudio.com/search?term=WPF%20MVVMExpress&target=VS&category=All%20categories&vsVersion=&sortBy=Relevance) |
+
+Extensions install the NuGet template pack and run `dotnet new`. They do not embed a second scaffold. Marketplace publish is manual from the `ide-extensions` workflow artifact.
+
 ## Packages
 
 | Package | TFM | Role |
@@ -41,6 +57,7 @@ There is no Shell host. Use a `Frame` named `NavigationHost`.
 | `Plugin.Wpf.MVVMExpress.Validation` | `net10.0` | DataAnnotations |
 | `Plugin.Wpf.MVVMExpress.Pagination` | `net10.0` | Lists / search |
 | `Plugin.Wpf.MVVMExpress.Testing` | `net10.0` | Fakes / leak probe |
+| `Plugin.Wpf.MVVMExpress.Templates` | `net10.0` | `dotnet new wpf-mvvmexpress` / `wpf-mvvmexpress-page` |
 
 Playground: `samples/Playground`. Docs: [getting started](docs/getting-started.md) · [API design](API-DESIGN.md) · [parity](API-PARITY.md).
 

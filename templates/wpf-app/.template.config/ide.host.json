@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/ide.host",
+  "order": 100,
+  "defaultSolutionName": "WpfApp1",
+  "description": {
+    "id": "Plugin.Wpf.MVVMExpress.WpfApp",
+    "text": "WPF app with MVVMExpress (Frame navigation, login replace-root, list, form, tests)."
+  }
+}

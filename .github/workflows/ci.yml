@@ -28,16 +28,10 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: nuvyntralabs/MauiEssentials
-          ref: main
-          path: .ci-tools
       - name: Require matching packable package versions
         run: |
           set -euo pipefail
-          script=".ci-tools/.github/scripts/check-versions.py"
-          python3 "$script" --plugin-root .
+          python3 .github/scripts/check-versions.py --plugin-root . --scope library
 
   version-check:
     name: NuGet release
@@ -78,6 +72,7 @@ jobs:
       - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Core.Tests/Plugin.Wpf.MVVMExpress.Core.Tests.csproj -c Release --nologo
       - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Validation.Tests/Plugin.Wpf.MVVMExpress.Validation.Tests.csproj -c Release --nologo
       - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Pagination.Tests/Plugin.Wpf.MVVMExpress.Pagination.Tests.csproj -c Release --nologo
+      - run: dotnet test tests/Plugin.Wpf.MVVMExpress.Templates.Tests/Plugin.Wpf.MVVMExpress.Templates.Tests.csproj -c Release --nologo
 
   linux:
     name: Pack linux
@@ -94,6 +89,7 @@ jobs:
           dotnet pack src/Plugin.Wpf.MVVMExpress.Validation/Plugin.Wpf.MVVMExpress.Validation.csproj -c Release -o artifacts
           dotnet pack src/Plugin.Wpf.MVVMExpress.Pagination/Plugin.Wpf.MVVMExpress.Pagination.csproj -c Release -o artifacts
           dotnet pack src/Plugin.Wpf.MVVMExpress.Testing/Plugin.Wpf.MVVMExpress.Testing.csproj -c Release -o artifacts
+          dotnet pack src/Plugin.Wpf.MVVMExpress.Templates/Plugin.Wpf.MVVMExpress.Templates.csproj -c Release -o artifacts
       - uses: actions/upload-artifact@v4
         with:
           name: nuget-linux

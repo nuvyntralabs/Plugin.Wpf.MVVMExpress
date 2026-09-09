@@ -19,4 +19,5 @@
 | `UseDeepLinks` | Skip |
 | `UseSecureSessionAuth` | Skip |
 | KeyboardManager / LeakAnalyser / native plugins | Skip |
-| Source generators / templates | Later |
+| Source generators | Skip |
+| Templates / VS Code / Visual Studio extensions | Port — `wpf-mvvmexpress` / `wpf-mvvmexpress-page`; wrappers call `dotnet new` |

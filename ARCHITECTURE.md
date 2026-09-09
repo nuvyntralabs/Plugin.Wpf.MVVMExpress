@@ -1,6 +1,6 @@
 # Plugin.Wpf.MVVMExpress Architecture
 
-Independent WPF MVVM family. **0.1.1-preview.** Aligned with the Plugin.Maui.MVVMExpress 1.3 Core contract, but **not** a package reference to that family.
+Independent WPF MVVM family. **0.1.2-preview.** Aligned with the Plugin.Maui.MVVMExpress 1.3 Core contract, but **not** a package reference to that family.
 
 ## Principles
 
@@ -18,6 +18,7 @@ Independent WPF MVVM family. **0.1.1-preview.** Aligned with the Plugin.Maui.MVV
 - `Plugin.Wpf.MVVMExpress.Navigation` — `WpfFrameNavigator`
 - `Plugin.Wpf.MVVMExpress.Dialogs` — `WpfDialogs`, AdornerLayer toasts
 - `Plugin.Wpf.MVVMExpress.Validation` / `.Pagination` / `.Testing`
+- `Plugin.Wpf.MVVMExpress.Templates` — `dotnet new wpf-mvvmexpress` / `wpf-mvvmexpress-page`
 
 ## Host
 

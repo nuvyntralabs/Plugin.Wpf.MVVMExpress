@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json.schemastore.org/vsix-publish",
+  "identity": {
+    "internalName": "WpfMVVMExpressVisualStudio"
+  },
+  "publisher": "nuvyntralabs",
+  "private": false
+}

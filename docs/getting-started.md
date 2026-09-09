@@ -1,5 +1,14 @@
 # Getting started
 
+Scaffold an app:
+
+```bash
+dotnet new install Plugin.Wpf.MVVMExpress.Templates
+dotnet new wpf-mvvmexpress -n MyApp
+```
+
+Or add the packages to an existing WPF project:
+
 ```bash
 dotnet add package Plugin.Wpf.MVVMExpress.Core
 dotnet add package Plugin.Wpf.MVVMExpress

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json.schemastore.org/ide.host",
+  "order": 200,
+  "description": {
+    "id": "Plugin.Wpf.MVVMExpress.Page",
+    "text": "WPF Page + ViewModel + service for MVVMExpress Frame navigation."
+  }
+}

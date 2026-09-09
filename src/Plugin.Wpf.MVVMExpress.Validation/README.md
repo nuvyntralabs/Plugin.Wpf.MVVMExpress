@@ -24,7 +24,7 @@ FluentValidation stays an optional app-level adapter. Trim: the package ships `I
 dotnet add package Plugin.Wpf.MVVMExpress.Validation
 ```
 
-Target framework: `net10.0`. Depends on [Core](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core). Version `0.1.1-preview`.
+Target framework: `net10.0`. Depends on [Core](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core). Version `0.1.2-preview`.
 
 ## Related
 

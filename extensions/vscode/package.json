@@ -1,0 +1,52 @@
+{
+  "name": "wpf-mvvmexpress",
+  "displayName": "WPF MVVMExpress",
+  "description": "Create WPF MVVMExpress apps and pages via dotnet new. Templates stay in Plugin.Wpf.MVVMExpress.Templates.",
+  "version": "0.1.2-preview",
+  "publisher": "nuvyntralabs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nuvyntralabs/Plugin.Wpf.MVVMExpress.git"
+  },
+  "homepage": "https://github.com/nuvyntralabs/Plugin.Wpf.MVVMExpress/tree/main/extensions",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "wpf",
+    "mvvm",
+    "mvvmexpress",
+    "dotnet",
+    "templates"
+  ],
+  "activationEvents": [
+    "onCommand:wpfmvvmexpress.createApp",
+    "onCommand:wpfmvvmexpress.addPage"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "wpfmvvmexpress.createApp",
+        "title": "WPF MVVMExpress: Create New App"
+      },
+      {
+        "command": "wpfmvvmexpress.addPage",
+        "title": "WPF MVVMExpress: Add Page"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.5.0"
+  }
+}

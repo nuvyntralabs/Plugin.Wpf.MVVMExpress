@@ -20,3 +20,6 @@ coverage*.xml
 coverage*.json
 *.binlog
 _bootstrap.py
+node_modules/
+extensions/vscode/out/
+*.vsix

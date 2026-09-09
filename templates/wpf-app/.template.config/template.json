@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Niladri Prasad Padhy",
+  "classifications": [ "WPF", "Windows", "MVVM" ],
+  "identity": "Plugin.Wpf.MVVMExpress.WpfApp",
+  "groupIdentity": "Plugin.Wpf.MVVMExpress",
+  "name": "MVVMExpress WPF App",
+  "shortName": "wpf-mvvmexpress",
+  "tags": {
+    "language": "C#",
+    "type": "solution"
+  },
+  "sourceName": "WpfApp1",
+  "preferNameDirectory": true,
+  "description": "A WPF app using Plugin.Wpf.MVVMExpress: Frame navigation, login replace-root, list, form, dialogs, and tests.",
+  "defaultName": "WpfApp1",
+  "guids": [
+    "2C4E6A80-1B3D-4F5A-9C7E-8D0F1A2B3C4D",
+    "3D5F7B91-2C4E-506B-AD8F-9E1A2B3C4D5E",
+    "4E608CA2-3D5F-617C-BE90-AF2B3C4D5E6F"
+  ],
+  "symbols": {
+    "LowerName": {
+      "type": "generated",
+      "generator": "casing",
+      "parameters": {
+        "source": "name",
+        "toLower": true
+      },
+      "replaces": "wpfapp1"
+    }
+  },
+  "primaryOutputs": [
+    { "path": "WpfApp1.sln" },
+    { "path": "WpfApp1/WpfApp1.csproj" },
+    { "path": "WpfApp1.Core/WpfApp1.Core.csproj" },
+    { "path": "WpfApp1.Tests/WpfApp1.Tests.csproj" }
+  ],
+  "postActions": [
+    {
+      "description": "Restore NuGet packages required by this project.",
+      "manualInstructions": [
+        { "text": "Run 'dotnet restore'" }
+      ],
+      "actionId": "210D431B-A78B-4D2F-B762-4ED3E3EA9025",
+      "continueOnError": true
+    }
+  ]
+}

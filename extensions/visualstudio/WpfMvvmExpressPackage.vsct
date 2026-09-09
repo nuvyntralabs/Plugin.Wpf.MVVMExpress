@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <Extern href="stdidcmd.h" />
+  <Extern href="vsshlids.h" />
+
+  <Commands package="guidWpfMvvmExpressPackage">
+    <Menus>
+      <Menu guid="guidWpfMvvmExpressCmdSet" id="WpfMvvmExpressMenu" priority="0x0710" type="Menu">
+        <Parent guid="guidSHLMainMenu" id="IDM_VS_MENU_TOOLS" />
+        <Strings>
+          <ButtonText>WPF MVVMExpress</ButtonText>
+        </Strings>
+      </Menu>
+    </Menus>
+
+    <Groups>
+      <Group guid="guidWpfMvvmExpressCmdSet" id="WpfMvvmExpressMenuGroup" priority="0x0600">
+        <Parent guid="guidWpfMvvmExpressCmdSet" id="WpfMvvmExpressMenu" />
+      </Group>
+    </Groups>
+
+    <Buttons>
+      <Button guid="guidWpfMvvmExpressCmdSet" id="CreateAppCommandId" priority="0x0100" type="Button">
+        <Parent guid="guidWpfMvvmExpressCmdSet" id="WpfMvvmExpressMenuGroup" />
+        <Strings>
+          <ButtonText>Create New App...</ButtonText>
+        </Strings>
+      </Button>
+      <Button guid="guidWpfMvvmExpressCmdSet" id="AddPageCommandId" priority="0x0200" type="Button">
+        <Parent guid="guidWpfMvvmExpressCmdSet" id="WpfMvvmExpressMenuGroup" />
+        <Strings>
+          <ButtonText>Add Page...</ButtonText>
+        </Strings>
+      </Button>
+    </Buttons>
+  </Commands>
+
+  <Symbols>
+    <GuidSymbol name="guidWpfMvvmExpressPackage" value="{a3c7e12f-8b4d-4e91-9c2a-6f0d8e1b7a44}" />
+    <GuidSymbol name="guidWpfMvvmExpressCmdSet" value="{b4d8f23a-9c5e-4f02-8d3b-7e1c9a0f6b55}">
+      <IDSymbol name="WpfMvvmExpressMenu" value="0x1000" />
+      <IDSymbol name="WpfMvvmExpressMenuGroup" value="0x1020" />
+      <IDSymbol name="CreateAppCommandId" value="0x0100" />
+      <IDSymbol name="AddPageCommandId" value="0x0101" />
+    </GuidSymbol>
+  </Symbols>
+</CommandTable>

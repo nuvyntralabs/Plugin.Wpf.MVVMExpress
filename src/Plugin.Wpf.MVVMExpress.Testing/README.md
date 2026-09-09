@@ -24,7 +24,7 @@ Also: `FakeDialogs`, `FakeMainThread`, `FakeConnectivity`, `FakeMessageHub`, `Sc
 dotnet add package Plugin.Wpf.MVVMExpress.Testing
 ```
 
-Target framework: `net10.0`. Depends on [Core](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core). Reference from test projects only. Version `0.1.1-preview`.
+Target framework: `net10.0`. Depends on [Core](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core). Reference from test projects only. Version `0.1.2-preview`.
 
 ## Related
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2-preview
+
+- `Plugin.Wpf.MVVMExpress.Templates`: `dotnet new wpf-mvvmexpress` (app) and `wpf-mvvmexpress-page` (item).
+- Visual Studio Code (`nuvyntralabs.wpf-mvvmexpress`) and Visual Studio (`nuvyntralabs.WpfMVVMExpress.VisualStudio`) extensions install the template pack and run `dotnet new`.
+
 ## 0.1.1-preview
 
 - Debounce coalesces rapid `ExecuteAsync` calls without a 20ms timing gap that could let both runs start on a loaded CI runner.

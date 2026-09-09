@@ -22,6 +22,6 @@ dotnet add package Plugin.Wpf.MVVMExpress.Core
 dotnet add package Plugin.Wpf.MVVMExpress
 ```
 
-Version `0.1.1-preview`. Shared / test code can stay on Core + `AddMvvmExpress()` without this package.
+Version `0.1.2-preview`. Shared / test code can stay on Core + `AddMvvmExpress()` without this package.
 
 License: MIT. Niladri Padhy / MauiEssentials.

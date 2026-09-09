@@ -24,7 +24,7 @@ public sealed class HomeViewModel : ViewModel
 dotnet add package Plugin.Wpf.MVVMExpress.Core
 ```
 
-Target framework: `net10.0`. Version `0.1.0-preview`.
+Target framework: `net10.0`. Version `0.1.1-preview`.
 
 ```csharp
 services.AddMvvmExpress(); // tests and shared libraries

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1-preview
+
+- Debounce coalesces rapid `ExecuteAsync` calls without a 20ms timing gap that could let both runs start on a loaded CI runner.
+
 ## 0.1.0-preview
 
 - Independent WPF family (no `Plugin.Maui.MVVMExpress.*` package references).

@@ -8,6 +8,7 @@
     <Description>dotnet new wpf-mvvmexpress (app) and wpf-mvvmexpress-page (XAML page, ViewModel, service, bindings, commands).</Description>
     <PackageTags>wpf;dotnet;mvvm;dotnet-new;templates;windows;mauiessentials;mvvm-express</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
     <IncludeContentInPack>true</IncludeContentInPack>
     <IncludeBuildOutput>false</IncludeBuildOutput>
     <IncludeSymbols>false</IncludeSymbols>
@@ -27,6 +28,7 @@
     <Compile Remove="..\..\templates\**\*" />
     <None Include="README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\nuget.png" Pack="true" PackagePath="icon.png" />
     <Content Include="..\..\templates\wpf-app\**\*" Exclude="..\..\templates\wpf-app\**\bin\**;**\obj\**">
       <Pack>true</Pack>
       <PackagePath>content/wpf-app/%(RecursiveDir)%(Filename)%(Extension)</PackagePath>

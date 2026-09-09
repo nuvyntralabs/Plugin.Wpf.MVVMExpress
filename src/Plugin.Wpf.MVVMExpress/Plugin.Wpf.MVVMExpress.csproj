@@ -8,6 +8,7 @@
     <RootNamespace>Plugin.Wpf.MVVMExpress</RootNamespace>
     <AssemblyName>Plugin.Wpf.MVVMExpress</AssemblyName>
     <PackageId>Plugin.Wpf.MVVMExpress</PackageId>
+    <PackageIcon>icon.png</PackageIcon>
     <Title>WPF MVVMExpress host — DI, dispatcher, lifecycle</Title>
     <Description>WPF host for MVVMExpress: UseWpfMvvmExpress, DispatcherMainThread, window context, and Loaded/Unloaded ViewModel lifecycle. Depends on Plugin.Wpf.MVVMExpress.Core.</Description>
   </PropertyGroup>
@@ -24,6 +25,7 @@
   <ItemGroup>
     <None Include="README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\nuget.png" Pack="true" PackagePath="icon.png" />
   </ItemGroup>
 
 </Project>

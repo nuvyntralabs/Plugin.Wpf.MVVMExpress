@@ -8,6 +8,7 @@
     <RootNamespace>Plugin.Wpf.MVVMExpress.Pagination</RootNamespace>
     <AssemblyName>Plugin.Wpf.MVVMExpress.Pagination</AssemblyName>
     <PackageId>Plugin.Wpf.MVVMExpress.Pagination</PackageId>
+    <PackageIcon>icon.png</PackageIcon>
     <Title>WPF MVVMExpress — pagination and search</Title>
     <Description>PagedCollection, SnapshotCollection, and SearchQuery for Plugin.Wpf.MVVMExpress lists.</Description>
   </PropertyGroup>
@@ -20,6 +21,7 @@
     <TrimmerRootDescriptor Include="ILLink.Descriptors.xml" />
     <None Include="README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\nuget.png" Pack="true" PackagePath="icon.png" />
   </ItemGroup>
 
   <ItemGroup>

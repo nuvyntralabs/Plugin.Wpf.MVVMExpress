@@ -8,6 +8,7 @@
     <RootNamespace>Plugin.Wpf.MVVMExpress.Dialogs</RootNamespace>
     <AssemblyName>Plugin.Wpf.MVVMExpress.Dialogs</AssemblyName>
     <PackageId>Plugin.Wpf.MVVMExpress.Dialogs</PackageId>
+    <PackageIcon>icon.png</PackageIcon>
     <Title>WPF MVVMExpress — dialogs and toasts</Title>
     <Description>WpfDialogs adapts IDialogs to MessageBox. WpfNotifier shows an AdornerLayer toast. ViewModels depend on IDialogs / INotifier, not Window.</Description>
   </PropertyGroup>
@@ -23,6 +24,7 @@
   <ItemGroup>
     <None Include="README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\nuget.png" Pack="true" PackagePath="icon.png" />
   </ItemGroup>
 
 </Project>

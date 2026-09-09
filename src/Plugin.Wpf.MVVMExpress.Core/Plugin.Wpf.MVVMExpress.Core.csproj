@@ -8,6 +8,7 @@
     <RootNamespace>Plugin.Wpf.MVVMExpress</RootNamespace>
     <AssemblyName>Plugin.Wpf.MVVMExpress.Core</AssemblyName>
     <PackageId>Plugin.Wpf.MVVMExpress.Core</PackageId>
+    <PackageIcon>icon.png</PackageIcon>
     <Title>WPF MVVMExpress Core — ViewModels, commands, state</Title>
     <Description>UI-framework-free MVVM primitives for WPF MVVMExpress: ObservableModel, ViewModel lifecycle, async commands, AsyncState, Outcome, messaging, INavigator, ICache, and IAuthState. No WPF or MAUI reference.</Description>
   </PropertyGroup>
@@ -22,6 +23,7 @@
     <TrimmerRootDescriptor Include="ILLink.Descriptors.xml" />
     <None Include="README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\nuget.png" Pack="true" PackagePath="icon.png" />
   </ItemGroup>
 
   <ItemGroup>

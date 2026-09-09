@@ -8,6 +8,7 @@
     <RootNamespace>Plugin.Wpf.MVVMExpress.Navigation</RootNamespace>
     <AssemblyName>Plugin.Wpf.MVVMExpress.Navigation</AssemblyName>
     <PackageId>Plugin.Wpf.MVVMExpress.Navigation</PackageId>
+    <PackageIcon>icon.png</PackageIcon>
     <Title>WPF MVVMExpress — Frame navigation</Title>
     <Description>WpfFrameNavigator maps ViewModel types to Page or UserControl instances on a WPF Frame. Modal windows use ShowDialog. INavigator and GuardedNavigator live in Core.</Description>
   </PropertyGroup>
@@ -23,6 +24,7 @@
   <ItemGroup>
     <None Include="README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\nuget.png" Pack="true" PackagePath="icon.png" />
   </ItemGroup>
 
 </Project>

@@ -1,3 +1,4 @@
+using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Plugin.Wpf.MVVMExpress.Diagnostics;
 using Plugin.Wpf.MVVMExpress.Generated;

@@ -1,6 +1,6 @@
 # Plugin.Wpf.MVVMExpress
 
-WPF host for MVVMExpress. Target: `net10.0-windows` with `UseWPF`. DI, dispatcher, window context, and Loaded/Unloaded lifecycle.
+WPF host for MVVMExpress. Target: `net10.0-windows10.0.17763.0` with `UseWPF`. DI, dispatcher, window context, and Loaded/Unloaded lifecycle.
 
 Depends on [Plugin.Wpf.MVVMExpress.Core](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core).
 

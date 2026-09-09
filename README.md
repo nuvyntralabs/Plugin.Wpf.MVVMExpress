@@ -35,9 +35,9 @@ There is no Shell host. Use a `Frame` named `NavigationHost`.
 | Package | TFM | Role |
 | --- | --- | --- |
 | `Plugin.Wpf.MVVMExpress.Core` | `net10.0` | ViewModels, commands, state, abstractions |
-| `Plugin.Wpf.MVVMExpress` | `net10.0-windows` | Host, dispatcher, lifecycle |
-| `Plugin.Wpf.MVVMExpress.Navigation` | `net10.0-windows` | `WpfFrameNavigator` |
-| `Plugin.Wpf.MVVMExpress.Dialogs` | `net10.0-windows` | MessageBox + AdornerLayer toast |
+| `Plugin.Wpf.MVVMExpress` | `net10.0-windows10.0.17763.0` | Host, dispatcher, lifecycle |
+| `Plugin.Wpf.MVVMExpress.Navigation` | `net10.0-windows10.0.17763.0` | `WpfFrameNavigator` |
+| `Plugin.Wpf.MVVMExpress.Dialogs` | `net10.0-windows10.0.17763.0` | MessageBox + AdornerLayer toast |
 | `Plugin.Wpf.MVVMExpress.Validation` | `net10.0` | DataAnnotations |
 | `Plugin.Wpf.MVVMExpress.Pagination` | `net10.0` | Lists / search |
 | `Plugin.Wpf.MVVMExpress.Testing` | `net10.0` | Fakes / leak probe |

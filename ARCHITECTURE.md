@@ -5,7 +5,7 @@ Independent WPF MVVM family. **0.1.0-preview.** Aligned with the Plugin.Maui.MVV
 ## Principles
 
 1. Core is UI-framework-free (`net10.0`). No WPF, no MAUI.
-2. Host / Navigation / Dialogs target `net10.0-windows` with `UseWPF`.
+2. Host / Navigation / Dialogs target `net10.0-windows10.0.17763.0` with `UseWPF`.
 3. ViewModels depend on `INavigator`, `IDialogs`, `IMainThread` — never `MessageBox` or `Frame`.
 4. One navigator per `Window` (`IWindowContext` / `WindowNavigatorRegistry`).
 5. No sibling MauiEssentials `PackageReference`. Apps may compose shared `net10.0` libraries themselves.

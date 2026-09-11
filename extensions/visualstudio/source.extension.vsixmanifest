@@ -4,7 +4,7 @@
     <Identity Id="nuvyntralabs.WpfMVVMExpress.VisualStudio" Version="1.0.0" Language="en-US" Publisher="Nuvyntra Labs" />
     <DisplayName>WPF MVVMExpress for Visual Studio</DisplayName>
     <Description xml:space="preserve">Install Plugin.Wpf.MVVMExpress.Templates and create WPF MVVMExpress apps and pages via dotnet new.</Description>
-    <MoreInfo>https://github.com/nuvyntralabs/Plugin.Wpf.MVVMExpress</MoreInfo>
+    <MoreInfo>https://nuvyntralabs.github.io/packages/plugin-wpf-mvvmexpress/</MoreInfo>
     <License>LICENSE</License>
     <Tags>WPF;MVVM;templates;dotnet new;mvvmexpress</Tags>
   </Metadata>

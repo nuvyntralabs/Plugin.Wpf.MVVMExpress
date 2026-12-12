@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Adds .NET 11. Multi-target libraries keep their existing frameworks and add net11. Single-target libraries are net11.
+
+
 ## 1.0.0
 
 - First stable release. Same Core contract as 0.1.2-preview: Frame navigation, dialogs, validation, pagination, templates, and IDE extensions.

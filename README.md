@@ -1,10 +1,10 @@
 # Plugin.Wpf.MVVMExpress
 
-Modular MVVM for **WPF** on .NET 10: ViewModels, async commands, Frame navigation, dialogs, validation, pagination.
+Modular MVVM for **WPF** on .NET 11: ViewModels, async commands, Frame navigation, dialogs, validation, pagination.
 
 **Product:** MVVMExpress (WPF family)
 **Package prefix:** `Plugin.Wpf.MVVMExpress`
-**Status:** `1.0.0` (stable)
+**Status:** `1.0.1` (stable)
 **This is not** Plugin.Maui.MVVMExpress and does not reference those packages.
 
 [![NuGet](https://img.shields.io/nuget/v/Plugin.Wpf.MVVMExpress.Core.svg?label=NuGet)](https://www.nuget.org/packages/Plugin.Wpf.MVVMExpress.Core)
@@ -50,14 +50,14 @@ Extensions install the NuGet template pack and run `dotnet new`. They do not emb
 
 | Package | TFM | Role |
 | --- | --- | --- |
-| `Plugin.Wpf.MVVMExpress.Core` | `net10.0` | ViewModels, commands, state, abstractions |
-| `Plugin.Wpf.MVVMExpress` | `net10.0-windows10.0.17763.0` | Host, dispatcher, lifecycle |
-| `Plugin.Wpf.MVVMExpress.Navigation` | `net10.0-windows10.0.17763.0` | `WpfFrameNavigator` |
-| `Plugin.Wpf.MVVMExpress.Dialogs` | `net10.0-windows10.0.17763.0` | MessageBox + AdornerLayer toast |
-| `Plugin.Wpf.MVVMExpress.Validation` | `net10.0` | DataAnnotations |
-| `Plugin.Wpf.MVVMExpress.Pagination` | `net10.0` | Lists / search |
-| `Plugin.Wpf.MVVMExpress.Testing` | `net10.0` | Fakes / leak probe |
-| `Plugin.Wpf.MVVMExpress.Templates` | `net10.0` | `dotnet new wpf-mvvmexpress` / `wpf-mvvmexpress-page` |
+| `Plugin.Wpf.MVVMExpress.Core` | `net11.0` | ViewModels, commands, state, abstractions |
+| `Plugin.Wpf.MVVMExpress` | `net11.0-windows10.0.17763.0` | Host, dispatcher, lifecycle |
+| `Plugin.Wpf.MVVMExpress.Navigation` | `net11.0-windows10.0.17763.0` | `WpfFrameNavigator` |
+| `Plugin.Wpf.MVVMExpress.Dialogs` | `net11.0-windows10.0.17763.0` | MessageBox + AdornerLayer toast |
+| `Plugin.Wpf.MVVMExpress.Validation` | `net11.0` | DataAnnotations |
+| `Plugin.Wpf.MVVMExpress.Pagination` | `net11.0` | Lists / search |
+| `Plugin.Wpf.MVVMExpress.Testing` | `net11.0` | Fakes / leak probe |
+| `Plugin.Wpf.MVVMExpress.Templates` | `net11.0` | `dotnet new wpf-mvvmexpress` / `wpf-mvvmexpress-page` |
 
 Playground: `samples/Playground`. Docs: [getting started](docs/getting-started.md) · [API design](API-DESIGN.md) · [parity](API-PARITY.md).
 

@@ -8,7 +8,7 @@ Independent WPF MVVM framework. Not a MAUI package.
 - Install: `dotnet add package Plugin.Wpf.MVVMExpress`
 - Register: `builder.Services.UseWpfMvvmExpress(o => o.UseFrameNavigation(...).UseDialogs())`
 - Version: 1.0.0
-- TFMs: net10.0 (Core) and net10.0-windows10.0.17763.0 (host)
+- TFMs: net11.0 (Core) and net11.0-windows10.0.17763.0 (host)
 - Template: `dotnet new install Plugin.Wpf.MVVMExpress.Templates` then `dotnet new wpf-mvvmexpress`
 - VS Code extension: https://marketplace.visualstudio.com/search?term=WPF%20MVVMExpress&target=VSCode&category=All%20categories&sortBy=Relevance
 - Visual Studio extension: https://marketplace.visualstudio.com/search?term=WPF%20MVVMExpress&target=VS&category=All%20categories&vsVersion=&sortBy=Relevance
